@@ -1,1 +1,1 @@
-### Thingking Machine
+### Differentiating Machine
